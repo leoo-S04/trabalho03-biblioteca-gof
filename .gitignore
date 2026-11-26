@@ -27,3 +27,6 @@ Thumbs.db
 
 # Configuração local do Claude Code (servidor de pré-visualização)
 .claude/launch.json
+
+# Pacote de entrega no Canvas (gerado a partir do Git com git archive)
+*.zip

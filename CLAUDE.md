@@ -41,7 +41,8 @@ Os detalhes de cada requisito ("O que implementar" e "Na arguição, saiba expli
 As etapas 0 a 6 e os diagramas do Astah estão concluídos. A equipe pediu um repositório **enxuto**:
 
 - **Não crie** guias de estudo, registros de decisões, arquivos de progresso nem outros documentos de acompanhamento.
-- Documentos do repositório: `README.md`, `docs/RASTREABILIDADE.md`, `REGISTRO_LLM.md` (uma linha curta por pedido relevante; a coluna "Decisão da equipe" é só da equipe) e `docs/uml/`.
+- Documentos do repositório: `README.md`, `docs/RASTREABILIDADE.md`, `REGISTRO_LLM.md` (uma linha curta por pedido relevante; a coluna "Decisão da equipe" é só da equipe), `docs/uml/` e os dois PDFs de apoio pedidos pela equipe em 26/11/2026 (`Roteiro_Apresentacao.pdf` e `Guia_de_Estudo.pdf`, na raiz).
+- A equipe agora tem 3 integrantes (Leo T., Vicente A. e Gustavos L.); o ex-integrante não deve aparecer em nenhum arquivo.
 - Antes de mudanças grandes (apagar ou reescrever partes do código, trocar a interface), explique em poucas linhas e pergunte.
 - Respostas no chat curtas e em linguagem simples.
 - Se o código mudar, regenere os diagramas com `ferramentas/astah/gerar.cmd` (Astah fechado).
