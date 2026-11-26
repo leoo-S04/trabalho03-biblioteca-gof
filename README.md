@@ -15,7 +15,7 @@ Pré-requisito: JDK 17 ou superior. O Maven Wrapper baixa o Maven na primeira ex
 |---|---|---|
 | **Compilar e rodar todos os testes** | `.\mvnw.cmd test` | `./mvnw test` |
 | Rodar a aplicação web | `.\mvnw.cmd spring-boot:run` | `./mvnw spring-boot:run` |
-| Gerar e rodar o jar | `.\mvnw.cmd package` e `java -jar target\biblioteca.jar` | `./mvnw package` e `java -jar target/biblioteca.jar` |
+| Gerar e rodar o jar | `mvnw.cmd package` e `java -jar target\biblioteca.jar` | `./mvnw package` e `java -jar target/biblioteca.jar` |
 
 Ao rodar a aplicação, o terminal para na linha `Started AplicacaoBiblioteca` e **fica assim de propósito**: o
 servidor está ligado. Deixe o terminal aberto e abra **http://localhost:8080** no navegador. Para desligar, volte ao
